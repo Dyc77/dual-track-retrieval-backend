@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-01-19T18:04:28.356026",
+  "mode": "actual",
+  "statistics": {
+    "total_files": 24,
+    "migrated": 24,
+    "skipped": 0,
+    "errors": 0,
+    "error_details": []
+  }
+}

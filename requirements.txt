@@ -1,0 +1,23 @@
+flask==2.3.3
+flask-cors==4.0.0
+openai>=1.50.0
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+PyMuPDF==1.26.4
+python-pptx==0.6.21
+comtypes>=1.4.0         # Windows COM (PPT/PPS/PPSX 轉換)
+Pillow>=10.4.0
+# ===== Redis（重要：正確版本）=====
+redis[hiredis]==5.0.1
+# 或者明確指定所有依賴
+# redis==5.0.1
+# hiredis==2.3.2
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+google-genai>=1.0.0
+
+# ===== 分層儲存系統依賴 =====
+boto3>=1.28.0           # AWS SDK
+botocore>=1.31.0        # boto3 核心
+APScheduler>=3.10.0     # 任務排程
